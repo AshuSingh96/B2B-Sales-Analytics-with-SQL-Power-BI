@@ -9,8 +9,6 @@ This project demonstrates the process of managing a B2B sales pipeline by levera
 - [Setup and Installation](#setup-and-installation)
 - [Data Cleaning](#data-cleaning)
 - [Power BI Dashboard](#power-bi-dashboard)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Overview
 
@@ -61,3 +59,38 @@ This project automates the sales data processing workflow, starting from uploadi
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/-B2B-Sales-Analytics-with-SQL-Power-BI
+
+## 🧹 Data Cleaning
+
+Data cleaning and transformation are performed in **MySQL** to ensure the dataset is accurate, consistent, and ready for analysis. The cleaning process focuses on improving data quality and preparing structured tables for Power BI reporting.
+
+Key cleaning steps include:
+
+- Handling missing or NULL values using conditional SQL statements
+- Removing duplicate records to maintain data integrity
+- Standardizing text fields such as deal stages, regions, and sales owner names
+- Normalizing inconsistent data formats
+- Creating SQL views for analytical reporting
+- Using functions like `TRIM()`, `CASE WHEN`, `COALESCE()`, and aggregation queries
+
+These transformations help convert raw sales data into a reliable dataset optimized for dashboard visualization.
+
+---
+
+## 📈 Power BI Dashboard Preview
+
+Below is the B2B Sales Pipeline dashboard included in this repository:
+
+![B2B Sales Dashboard](Dashboard.jpg)
+
+### Dashboard Highlights
+
+- KPI Cards: Won Deals, Lost Deals, Avg Deal Value, Conversion Rate  
+- Sector-wise deal value analysis  
+- Product-wise close value distribution  
+- Opportunities across pipeline stages  
+- Deal trend over time  
+- Agent-wise performance treemap  
+- Interactive slicers for Sales Agents and Managers
+
+👉 Open **`dashboard.pbix`** in Power BI Desktop to explore the full interactive version.
